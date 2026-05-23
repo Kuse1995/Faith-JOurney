@@ -1,0 +1,7 @@
+{
+  "name": "FaithJourney Kids",
+  "description": "An interactive faith-based learning platform for children featuring games, books, and an AI Bible Buddy assistant. Includes a secure mobile money payment integration simulation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
